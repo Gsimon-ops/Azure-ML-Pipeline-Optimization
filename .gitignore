@@ -1,0 +1,19 @@
+
+# Local configuration
+.azureml/
+config.json
+.env
+.env.*
+
+# Temporary files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.log
+Untitled*.ipynb
+
+# Local datasets and model artifacts
+bankmarketing_train.csv
+bankmarketing_mltable/
+best_automl_model/
+training/

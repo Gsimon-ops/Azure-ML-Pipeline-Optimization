@@ -1,7 +1,12 @@
+channels:
+  - conda-forge
 dependencies:
-  - python=3.6.2
-  - scikit-learn
-  - numpy
-  - pandas
+  - python=3.10
+  - pip
   - pip:
-    - azureml-defaults
+      - numpy==1.26.4
+      - pandas==2.2.3
+      - scikit-learn==1.5.2
+      - joblib
+      - azureml-defaults==1.61.0
+      - azureml-dataset-runtime==1.61.0
